@@ -2,7 +2,7 @@
   "checkinTime": "2:00 PM",
   "checkoutTime": "12:00 NN",
   "daytourEnd": "6:00 PM",
-  "downpaymentNonRefundable": true,
+  "downpaymentNonRefundable": false,
   "rebookWindowDaysBeforeCheckin": 7,
   "rebookValidMonths": 6,
   "petsAllowed": true,
