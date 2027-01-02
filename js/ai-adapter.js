@@ -168,8 +168,23 @@
 
   registerProvider("auto", autoProvider);
 
-  /** Ask the active provider a question. `context` is reserved for future providers (conversation history, etc). */
+  /** Ask the active provider a question. `context` is reserved for future providers (conversation history, etc).
+   *
+   *  Availability gets first refusal, ahead of both the FAQ engine and the AI.
+   *  It has to: a question like "available ba kayo Jan 15?" would otherwise be
+   *  answered from static FAQ text (which cannot know) or sent to the AI (which
+   *  costs credits and would still be guessing). CampEnokiAvailability.answer()
+   *  returns null for anything that isn't a calendar question, or if the feed
+   *  isn't configured or is unreachable, so normal routing is unaffected. */
   async function ask(query, context) {
+    if (global.CampEnokiAvailability) {
+      try {
+        const live = await global.CampEnokiAvailability.answer(query);
+        if (live) return live;
+      } catch (e) {
+        console.warn("Availability check failed, falling back to normal routing:", e);
+      }
+    }
     const handler = providers[activeProvider];
     return handler(query, context);
   }

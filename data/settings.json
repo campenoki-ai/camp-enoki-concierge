@@ -10,5 +10,6 @@
   "offerDayTour": false,
   "bookingUrl": "https://digitalnomadinph.github.io/camp-enoki-app/",
   "driveApiKey": "AIzaSyBX8f-t0DjzKk6uDn4rLZlcnHVzrGKcopo",
-  "chatLogUrl": "https://script.google.com/macros/s/AKfycbyuGFtDhKEvALjf1GbKkFOrTFCMghJgmw3m7B6QUN4Q5UB2UlbmeGexYk7Qim2mfApKxg/exec"
+  "chatLogUrl": "https://script.google.com/macros/s/AKfycbyuGFtDhKEvALjf1GbKkFOrTFCMghJgmw3m7B6QUN4Q5UB2UlbmeGexYk7Qim2mfApKxg/exec",
+  "bookingApiUrl": "https://script.google.com/macros/s/AKfycby1EMAUgPxTYs2ymbwH8c_D5YLr3XIgUlUGu9dY4zB7_M9pXnVFb2P0RmyaolBBk2D1Ow/exec"
 }

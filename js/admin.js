@@ -821,6 +821,12 @@
           type: "text",
           hint: "Every AI concierge conversation gets logged as a row in a Google Sheet, and anything you type into that row's \"Owner Reply\" column shows up in the guest's chat within ~8 seconds. See server/CHAT_LOG_SETUP.md for the one-time setup (create a Sheet, paste a script, deploy it, paste the resulting URL here). Leave blank to disable — chat still works normally either way.",
         },
+        {
+          key: "bookingApiUrl",
+          label: "Booking app /exec URL (for live availability)",
+          type: "text",
+          hint: "Lets the concierge answer \"are you available on Jan 15?\" from your real booking calendar — instantly, free, and always current (no AI credits used). Paste your booking app's Web App /exec URL (the same Apps Script deployment the Booking site uses). It only reads which dates are taken — never guest names, contacts or amounts. Leave blank to disable; the chat still works normally either way.",
+        },
       ],
     });
   }
